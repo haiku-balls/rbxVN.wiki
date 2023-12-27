@@ -1,4 +1,11 @@
 # Visual Novel Documentation
+
+## Configuration
+Within the module there is a configuration folder with values.
+### bgmFade
+**_Experimental_** -- _When enabled this mimics the "fade" feature in Visual Novels like Rewrite._  
+When a voice line is active, the BGM will fade to a lower volume; after some time the BGM will fade back to normal volume.
+
 ## Functions
 ### Say Dialogue (Line; w/ Voice Line Support)
 ```lua
