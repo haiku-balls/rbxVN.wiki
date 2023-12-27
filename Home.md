@@ -5,7 +5,7 @@
 vnEngine.sayDialogue(subject: string, text: string, color: string, voiceName: string, soundFX: string)
 ```
 ### Arguments
-- subject (string; optional): _The name of the person speaking. Set this to "nil" to omit it. Commonly in VNs this is the main character's inner voice.
+- subject (string; optional): _The name of the person speaking. Set this to "nil" to omit it. Commonly in VNs this is the main character's inner voice._
 - text (string; required): _The text to say._
 - color (string; optional): _The hex code (#00000) of the color you want to set the text as._
 - voiceName (string; optional): _The name of the voice line you want to play. (Name of the instance in explorer)_
