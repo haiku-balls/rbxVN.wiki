@@ -18,6 +18,13 @@ vnEngine.sayDialogue(subject: string, text: string, color: string, voiceName: st
 - voiceName (string; optional): _The name of the voice line you want to play. (Name of the instance in explorer)_
 - soundFX (unused; experimental)
 
+### Example Usage
+```lua
+vnEngine.sayDialogue("Kotarou", [["Sorry, but I'm not really into card games..."]], "#ffce53")
+```
+
+***
+
 ### BGM
 ```lua
 vnEngine.BGM(bgmName: string, fadeOut: boolean, fadeIn: boolean, fadeDuration: number)
@@ -28,6 +35,13 @@ vnEngine.BGM(bgmName: string, fadeOut: boolean, fadeIn: boolean, fadeDuration: n
 - fadeOut (boolean; optional): _Whether or not to fade out the current BGM._
 - fadeIn (boolean; optional): _Whether or not to fade in this BGM after it starts playing._
 - fadeDuration (boolean; required IF fade is enabled): _How long (in seconds) should the fading take place for._
+
+### Example Usage
+```lua
+vnEngine.BGM("dis_pain")
+```
+
+***
 
 ### Audio Clip (SFX)
 ```lua
