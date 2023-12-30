@@ -6,6 +6,9 @@ Within the module there is a configuration folder with values.
 **_Experimental_** -- _When enabled this mimics the "fade" feature in Visual Novels like Rewrite._  
 When a voice line is active, the BGM will fade to a lower volume; after some time the BGM will fade back to normal volume.
 
+### theme
+**_Experimental_** -- A string of the theme you want to use. Possible themes are listed [here](https://github.com/haiku-balls/roblox_visualNovel/wiki/Themes).
+
 ## Functions
 ### Say Dialogue (Line; w/ Voice Line Support)
 ```lua
